@@ -1,4 +1,5 @@
-# 🚚 Real-Time Supply Chain Analytics Dashboard (Python + Streamlit)
+# 🌐 **Live Dashboard:** [Click to View App] (https://realtimesupplychainproject-r2pfmtsvnxuxpqbjkupar9.streamlit.app/)
+🚚 Real-Time Supply Chain Analytics Dashboard (Python + Streamlit)
 
 ### 👨‍💻 Developed by: GEDELA LOKESH
 
